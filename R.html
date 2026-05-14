@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rajesh Kr. Mishra — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --text: #000000;
+      --text-muted: #333333;
+      --bg: #ffffff;
+      --rule: #000000;
+      --page-max: 1080px;
+      --page-padY: 0.65rem;
+      --page-padX: 0.65rem;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 11.5px;
+      line-height: 1.4;
+    }
+
+    .page {
+      max-width: var(--page-max);
+      margin: 0 auto;
+      padding: min(0.55in, 22px) min(0.5in, 20px);
+    }
+
+    header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 0.2rem;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .tagline {
+      margin: 0 0 0.45rem;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .summary {
+      margin: 6px 0 0;
+      font-size: 10.25px;
+      line-height: 1.4;
+      text-align: justify;
+      color: var(--text);
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem 1rem;
+      margin-bottom: 0.55rem;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .contact-row a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .contact-row a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 16px;
+      height: 16px;
+      flex: 0 0 12px;
+      color: currentColor;
+    }
+
+    .icon svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      fill: currentColor;
+    }
+
+    .contact-item .icon {
+      width: 13px;
+      height: 13px;
+      flex: 0 0 13px;
+      opacity: 0.92;
+    }
+
+    .contact-item a {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .contact-item.linkedin .icon {
+      margin-right: 2px;
+    }
+
+    .rule-heavy {
+      border: none;
+      height: 2px;
+      background: var(--rule);
+      margin: 0 0 14px;
+    }
+
+    .columns {
+      display: flex;
+      align-items: flex-start;
+      gap: 22px;
+    }
+
+    .col-main {
+      flex: 1 1 69%;
+      min-width: 0;
+      padding-right: 22px;
+      border-right: 1px solid #000;
+    }
+
+    .col-side {
+      flex: 1 1 29%;
+      min-width: 0;
+      font-size: 10px;
+      line-height: 1.34;
+    }
+
+    .col-side .section-head {
+      font-size: 11px;
+      margin: 10px 0 0;
+      padding-bottom: 4px;
+    }
+
+    .col-side section:first-child .section-head {
+      margin-top: 2px;
+    }
+
+    .skills-list.skills-compact {
+      margin: 0;
+      padding-left: 16px;
+      list-style-type: disc;
+    }
+
+    .skills-list.skills-compact li {
+      margin: 8px 0 6px;
+      line-height: 1.22;
+      padding-left: 2px;
+    }
+
+    .skills-list.skills-compact li:last-child {
+      margin-bottom: 0;
+    }
+
+    .skills-list.skills-compact strong::after {
+      content: ":";
+    }
+
+    .key-contrib-side .subhead {
+      margin: 5px 0 2px;
+      font-size: 9px;
+    }
+
+    .key-contrib-side ul {
+      padding-left: 14px;
+    }
+
+    .key-contrib-side ul li {
+      margin-bottom: 3px;
+      font-size: 9.5px;
+      line-height: 1.32;
+    }
+
+    .col-side .project-title {
+      margin: 6px 0 2px;
+      font-size: 10px;
+    }
+
+    .col-side .project-title:first-of-type {
+      margin-top: 10px;
+    }
+
+    .col-side section.projects-block ul li {
+      margin-bottom: 4px;
+      line-height: 1.42;
+    }
+
+    section {
+      margin-bottom: 15px;
+    }
+
+    .col-side section {
+      margin-bottom: 18px;
+    }
+
+    .section-head {
+      font-size: 12px;
+      font-weight: 700;
+      margin: 18px 0 0;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--rule);
+    }
+
+    .col-main .section-head {
+      margin-top: 18px;
+    }
+
+    .col-main section:first-child .section-head {
+      margin-top: 2px;
+    }
+
+    .job {
+      margin-top: 12px;
+    }
+
+    .job-title {
+      font-weight: 700;
+      margin: 0 0 2px;
+    }
+
+    .job-meta {
+      font-style: italic;
+      color: var(--text-muted);
+      font-size: 10px;
+      margin: 0 0 6px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 16px;
+    }
+
+    ul li {
+      margin-bottom: 4px;
+    }
+
+    ul li::marker {
+      font-size: 0.85em;
+    }
+
+    .subhead {
+      font-weight: 700;
+      margin: 9px 0 4px;
+      font-size: 10px;
+    }
+
+    .project-title {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-weight: 700;
+      margin: 8px 0 3px;
+    }
+
+    .project-title:first-of-type {
+      margin-top: 4px;
+    }
+
+    .project-title .icon {
+      width: 12px;
+      height: 12px;
+      flex: 0 0 12px;
+      vertical-align: -0.08em;
+    }
+
+    .project-title a {
+      color: inherit;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      margin-left: 0;
+      white-space: nowrap;
+    }
+
+    .project-title a:hover {
+      text-decoration: underline;
+    }
+
+    @page {
+      size: A4;
+      margin: 0.34in 0.28in;
+    }
+
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      html,
+      body {
+        height: auto;
+        overflow: visible;
+      }
+
+      body {
+        font-size: 9.25px;
+        line-height: 1.26;
+      }
+
+      .page {
+        max-width: none;
+        padding: 0.18in 0.22in;
+      }
+
+      .columns {
+        display: table;
+        width: 100%;
+        table-layout: fixed;
+        border-collapse: collapse;
+        break-before: avoid;
+        page-break-before: avoid;
+      }
+
+      .col-main,
+      .col-side {
+        display: table-cell;
+        vertical-align: top;
+      }
+
+      .col-main {
+        width: 64%;
+        padding-right: 16px;
+      }
+
+      .col-side {
+        width: 36%;
+        padding-left: 16px;
+      }
+
+      .rule-heavy {
+        margin-bottom: 6px;
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      header {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      /* Avoid an empty trailing printed page when margins/break hints stack. */
+      .page {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      section {
+        margin-bottom: 6px;
+      }
+
+      .col-side section {
+        margin-bottom: 7px;
+      }
+
+      .job {
+        margin-top: 5px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .projects-block>div,
+      .key-contrib-side .subhead,
+      .key-contrib-side .subhead+ul {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      ul li {
+        margin-bottom: 1.5px;
+        orphans: 2;
+        widows: 2;
+      }
+
+      h1 {
+        font-size: 18px;
+        margin-bottom: 0.15rem;
+      }
+
+      .tagline {
+        font-size: 9px;
+        margin-bottom: 0.3rem;
+        letter-spacing: 0.06em;
+      }
+
+      .contact-row {
+        margin-bottom: 0.25rem;
+        font-size: 8.75px;
+      }
+
+      .summary {
+        font-size: 9.25px;
+        line-height: 1.32;
+        margin-top: 3px;
+      }
+
+      .section-head {
+        margin-top: 7px;
+        padding-bottom: 2px;
+        font-size: 11px;
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      .col-main section:first-child .section-head {
+        margin-top: 0;
+      }
+
+      .key-contrib-side .subhead {
+        margin: 4px 0 2px;
+      }
+
+      .skills-list.skills-compact li {
+        margin: 5px 0 4px;
+        line-height: 1.24;
+      }
+
+      .col-side section.projects-block ul li {
+        margin-bottom: 1.5px;
+        line-height: 1.24;
+      }
+
+      .col-side .project-title {
+        margin: 5px 0 1px;
+      }
+
+      .col-side .project-title:first-of-type {
+        margin-top: 4px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .columns {
+        flex-direction: column;
+        gap: 0;
+      }
+
+      .col-main {
+        border-right: none;
+        border-bottom: 1px solid #000;
+        padding-right: 0;
+        padding-bottom: 14px;
+        margin-bottom: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <header>
+      <h1>Rajesh Kr. Mishra</h1>
+      <div class="contact-row">
+        <span class="contact-item"><span class="icon" aria-hidden="true"><svg viewBox="0 0 16 16">
+              <path
+                d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.33c-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.58 7.58 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+            </svg></span><a href="https://github.com/mishra1998" target="_blank" rel="noopener">mishra1998</a></span>
+        <span class="contact-item"><span class="icon" style="color:#0d9488;" aria-hidden="true"><svg
+              viewBox="0 0 16 16">
+              <path
+                d="M2 2h12v12H2V2Zm1 1v2h10V3H3Zm0 3v9h10V6H3Z" />
+            </svg></span><a href="https://rajeshapm.netlify.app/" target="_blank" rel="noopener">Portfolio</a></span>
+        <span class="contact-item"><span class="icon" style="color:#1a73e8;" aria-hidden="true"><svg
+              viewBox="0 0 24 24">
+              <path
+                d="M12 2.25c-3.866 0-7 3.134-7 7 0 5.25 7 12.75 7 12.75s7-7.5 7-12.75c0-3.866-3.134-7-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z" />
+            </svg></span>Delhi, India</span>
+        <span class="contact-item linkedin"><span class="icon" style="color:#0077b5;" aria-hidden="true"><svg
+              viewBox="0 0 16 16">
+              <circle cx="8" cy="8" r="7" fill="currentColor" />
+              <circle cx="5.1" cy="5.15" r="1.05" fill="#ffffff" />
+              <path fill="#ffffff"
+                d="M4.1 7.1h2v4.7h-2zM7.2 7.1h1.9v.7h.03c.26-.5.91-.86 1.87-.86 2 0 2.37 1.18 2.37 2.71v2.85h-2V10.1c0-.57-.01-1.31-.89-1.31s-1.03.62-1.03 1.27v2.52h-2V7.1z" />
+            </svg></span><a href="https://www.linkedin.com/in/rajesh-mishra9673" target="_blank" rel="noopener">Rajesh
+            Mishra</a></span>
+        <span class="contact-item"><span class="icon" style="color:#c5221f;" aria-hidden="true"><svg
+              viewBox="0 0 16 16">
+              <path
+                d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v.217L8 8.917 0 4.217V4Zm0 1.383v6.617A2 2 0 0 0 2 14h12a2 2 0 0 0 2-2V5.383l-7.4 4.625a1 1 0 0 1-1.06 0L0 5.383Z" />
+            </svg></span><a href="mailto:rajeshmishraa1998@gmail.com">rajeshmishraa1998@gmail.com</a></span>
+        <span class="contact-item"><span class="icon" style="color:#1a73e8;" aria-hidden="true"><svg
+              viewBox="0 0 16 16">
+              <circle cx="8" cy="8" r="7" fill="currentColor" />
+              <path fill="#ffffff"
+                d="M5.74 4.87a.48.48 0 0 1 .52-.12l1.44.58c.17.07.26.25.22.43l-.31 1.25a.48.48 0 0 1-.33.29l-.85.08a6.7 6.7 0 0 0 2.92 2.92l.08-.85a.48.48 0 0 1 .29-.33l1.25-.31a.48.48 0 0 1 .43.22l.58 1.44a.48.48 0 0 1-.12.52l-.73.73a.75.75 0 0 1-.54.2 4.53 4.53 0 0 1-2.82-1.36A4.53 4.53 0 0 1 4.8 6.14a.75.75 0 0 1 .2-.54l.73-.73Z" />
+            </svg></span><a href="tel:+917982253883">+91 79822 53883</a></span>
+      </div>
+    </header>
+    <hr class="rule-heavy">
+
+    <div class="columns">
+      <div class="col-main">
+        <section>
+          <div class="section-head">Experience</div>
+
+          <article class="job">
+            <p class="job-title">MH Markets | Software Engineer</p>
+            <p class="job-meta">Oct 2025 - Present | Dubai, United Arab Emirates</p>
+            <ul>
+              <li>Designed and shipped an end-to-end payment gateway backend (NestJS monorepo) covering merchant HMAC
+                APIs, admin and merchant portals, PSP routing, webhooks, and ledger-style balances on PostgreSQL.</li>
+              <li>Architected NestJS microservices over TCP with an HTTP gateway, shared Zod contracts, and Drizzle ORM
+                migrations; built deposit and withdrawal pipelines with idempotency, a transaction state machine, PSP
+                adapters, and async merchant callbacks via Redis and BullMQ.</li>
+              <li>Implemented merchant finance (per-currency fees, thresholds, limits), balance operations (credit,
+                debit, freeze, settle), maker-checker settlements, idempotent scheduled penalties, webhook verification,
+                and secure PSP secret management.</li>
+              <li>Secured portals with Better Auth and RBAC; protected external APIs via merchant API keys, HMAC
+                signing, and IP allowlisting, strengthening API security and reducing unauthorized-access risk.</li>
+              <li>Integrated Strapi headless CMS with a Next.js frontend, enabling 20 locales to publish through a
+                single CMS-driven flow and cutting content rollout effort across markets.</li>
+              <li>Drove Agile delivery through sprint planning, stand-ups, and retrospectives, ensuring predictable,
+                high-quality releases.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <p class="job-title">Airpay Financial Technology | Software Engineer II</p>
+            <p class="job-meta">Nov 2023 - Oct 2025 | Gurgaon, India</p>
+            <ul>
+              <li>Developed and optimized scalable Node.js backend services powering loan products across India,
+                Tanzania, and Zanzibar, improving throughput and reliability.</li>
+              <li>Implemented loan-origination and servicing workflows spanning customer onboarding, document
+                processing, repayment updates, and collections operations.</li>
+              <li>Led code reviews and enforced best practices, reducing production bugs by 30% and improving long-term
+                maintainability.</li>
+              <li>Developed, generated, and executed automated test cases using Playwright and AI-assisted script
+                generation, improving test coverage, reducing manual QA effort, and enhancing regression stability and
+                release quality.</li>
+              <li>Integrated payment gateways, document services, and credit-bureau checks to strengthen underwriting
+                decisions and streamline fintech operations.</li>
+              <li>Designed and integrated n8n workflows for scheduled jobs, API refreshes, status updates,
+                notifications, and mailers, automating operational tasks and reducing manual effort.</li>
+              <li>Validated APIs and end-to-end flows with Jest, Mocha, and Postman, catching regressions early and
+                stabilizing critical loan journeys.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <p class="job-title">Fininfinity Technologies Pvt. Ltd. | Software Engineer</p>
+            <p class="job-meta">Jan 2022 - Nov 2023 | Gurgaon, India</p>
+            <ul>
+              <li>Developed backend and frontend features for a digital financial-products platform using Node.js,
+                React.js, and Next.js within a microservices architecture, centralizing user data across products to
+                improve scalability and consistency.</li>
+              <li>Built financial dashboards and internal reporting tools, streamlining operations and improving
+                customer insights for business stakeholders.</li>
+              <li>Integrated ClickHouse with a Node.js reporting service to power a high-performance data warehouse,
+                enabling faster financial analytics and reducing query times.</li>
+              <li>Implemented microservices to unify user and product data across financial offerings, improving data
+                consistency and reducing integration overhead.</li>
+              <li>Converted Figma designs into reusable React components, accelerating delivery and maintaining a
+                consistent user experience across dashboards and admin workflows.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="key-contrib-side">
+          <div class="section-head">Key Contributions &amp; Technical Expertise</div>
+
+          <p class="subhead">Payment Gateway Platform</p>
+          <ul>
+            <li>Designed Drizzle + PostgreSQL schemas for merchants, transactions, finance, balances, and routing;
+              enforced integrity via constraints, enums, and idempotency patterns.</li>
+            <li>Built idempotent APIs, a fee and routing engine, verified webhooks, transaction lifecycle management,
+              and asynchronous merchant callbacks.</li>
+            <li>Implemented configurable finance rules and balance operations with maker-checker audit paths for
+              sensitive actions.</li>
+          </ul>
+
+          <p class="subhead">Backend Development for Loan Systems</p>
+          <ul>
+            <li>Delivered the full loan lifecycle from application to foreclosure with document handling,
+              payment-gateway, and credit-bureau integrations.</li>
+            <li>Designed secure auth flows using JWT, OTP, and role-based access control.</li>
+          </ul>
+
+          <p class="subhead">Admin Panel &amp; Reporting</p>
+          <ul>
+            <li>Built ClickHouse/Redis-backed reporting microservices and risk-segmented recovery dashboards.</li>
+            <li>Authored and documented RESTful APIs with Swagger and Postman, improving developer collaboration and
+              reducing support queries.</li>
+          </ul>
+
+          <p class="subhead">Workflow Automation</p>
+          <ul>
+            <li>Automated DPD refreshes, payment updates, and mailer campaigns using n8n.</li>
+          </ul>
+
+        </section>
+
+      </div>
+
+      <aside class="col-side">
+        <section class="skills-main">
+          <div class="section-head">Skills</div>
+          <ul class="skills-list skills-compact">
+            <li><strong>Languages</strong> JavaScript, TypeScript</li>
+            <li><strong>Frameworks</strong> NestJS, Node.js, Express, React.js, Next.js, Strapi</li>
+            <li><strong>Databases &amp; Infra</strong> PostgreSQL (Drizzle ORM), MySQL, ClickHouse, Redis, BullMQ</li>
+            <li><strong>Auth &amp; Security</strong> Better Auth, JWT, OAuth 2.0, HMAC, RBAC</li>
+            <li><strong>Testing &amp; QA</strong> Playwright, Jest, Mocha, Zod, AI-assisted test generation</li>
+            <li><strong>Tools</strong> Git, Bitbucket, Jira, Swagger, Postman, Superset, Listmonk</li>
+            <li><strong>Automation</strong> n8n, workflow automation, mailers</li>
+            <li><strong>Practices</strong> Agile, Scrum, Code Reviews, CI/CD, RESTful API design</li>
+          </ul>
+        </section>
+
+        <section class="projects-block">
+          <div class="section-head">Projects</div>
+
+          <div>
+            <div class="project-title">Financial Portfolio Manager <a
+                href="https://github.com/mishra1998/-Financial-Portfolio-Manager" target="_blank" rel="noopener"
+                aria-label="Financial Portfolio Manager on GitHub"><span class="icon" aria-hidden="true"><svg
+                    viewBox="0 0 16 16">
+                    <path
+                      d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.33c-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.58 7.58 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+                  </svg></span></a></div>
+            <ul>
+              <li>Designed and developed a comprehensive end-to-end web application that allows users to track and
+                manage their financial assets in one place.</li>
+              <li>The platform enables users to list their
+                investments, loans, debts, and other financial holdings, providing a structured and intuitive dashboard
+                for easy access</li>
+              <li>Implemented MFA and secure sharing system.</li>
+              <li>
+                Allows users to share their portfolio with family members, relatives, or trusted contacts , ensuring
+                transparency and easy access to important financial details
+              </li>
+              <li>Integrated MFA to enhance security and protect sensitive financial data.</li>
+              <li>Built a responsive dashboard for financial overview.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="project-title">Email Signature Management <a
+                href="https://github.com/mishra1998/Multi-Tenant-Email-Signature-Management" target="_blank"
+                rel="noopener" aria-label="Email Signature Management on GitHub"><span class="icon"
+                  aria-hidden="true"><svg viewBox="0 0 16 16">
+                    <path
+                      d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.33c-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.58 7.58 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+                  </svg></span></a></div>
+            <ul>
+              <li>Developed a system that allows company administrators to log in, select a standardized email signature
+                template , and apply it across all
+                employees</li>
+              <li>Integrated Microsoft Graph API and Entra ID (Azure AD) for multi-tenant signature control.</li>
+              <li>Implemented OAuth 2.0 Client Credentials Flow for secure access to employee mailbox data.</li>
+              <li>Built an admin system to select and apply standardized email templates across Microsoft 365 users.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="project-title">Group-Based Loan Processing System for Amcos-Type Cooperatives <a
+                href="https://github.com/mishra1998/Group-Based-Loan-Processing-System" target="_blank" rel="noopener"
+                aria-label="Group-Based Loan Processing System on GitHub"><span class="icon" aria-hidden="true"><svg
+                    viewBox="0 0 16 16">
+                    <path
+                      d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.33c-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.58 7.58 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+                  </svg></span></a></div>
+            <ul>
+              <li>Developed a full-stack system to handle group loan origination for Amcos-style co-operative
+                organizations with multiple roles like Chairman, Secretary, and Group Members.</li>
+              <li>Registrar initiates group inquiry and sets eligibility
+                rules</li>
+              <li>Chairman & Secretary submit group documents
+                and approve members.</li>
+              <li>Underwriting engine evaluates group eligibility based on member financials and total risk score.</li>
+              <li>Implemented automation via n8n to handle status
+                alerts, and loan disbursement notifications.</li>
+
+            </ul>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </div>
+</body>
+
+</html>
